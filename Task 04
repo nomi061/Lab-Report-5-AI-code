@@ -1,0 +1,26 @@
+M1 = [[5, 5],
+      [1, 2]]
+M2 = [[0, 1],
+      [1, 0]]
+result = [
+    [M1[0][0]*M2[0][0] + M1[0][1]*M2[1][0],
+     M1[0][0]*M2[0][1] + M1[0][1]*M2[1][1]],
+    [M1[1][0]*M2[0][0] + M1[1][1]*M2[1][0],
+     M1[1][0]*M2[0][1] + M1[1][1]*M2[1][1]]
+]
+transpose = [
+    [result[0][0], result[1][0]],
+    [result[0][1], result[1][1]]
+]
+print("Matrix M1:")
+for row in M1:
+    print(row)
+print("\nMatrix M2:")
+for row in M2:
+    print(row)
+print("\nResultant Matrix (M1 x M2):")
+for row in result:
+  print(row)
+print("\nTranspose of Resultant Matrix:")
+for row in transpose:
+    print(row)
