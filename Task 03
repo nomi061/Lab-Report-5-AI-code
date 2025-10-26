@@ -1,0 +1,4 @@
+array = [1, 2, 3, 4]
+print("Original array:", array)
+float_array = [float(i) for i in array]
+print("Array converted to a float type:", float_array)
