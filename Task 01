@@ -1,0 +1,6 @@
+array = [[0, 1], [2, 3]]
+flattened = [num for row in array for num in row]
+print("Original flattened array:")
+print(array)
+print("Maximum value of the above flattened array:", max(flattened))
+print("Minimum value of the above flattened array:", min(flattened))
